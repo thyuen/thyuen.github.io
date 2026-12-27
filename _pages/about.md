@@ -25,7 +25,7 @@ Before joining Monash, Dr Yuen was an Assistant Professor in the [Department of 
     <h2 id="research-interest">Research Interest</h2>
     <p>Dr Yuen's research focuses on:</p>
     <ul>
-      <li><strong>Cryptography</strong>: public-key encryption, digital signatures, and zero-knowledge proofs.</li>
+      <li><strong>Cryptography</strong>: public-key encryption, digital signatures, post-quantum cryptography and zero-knowledge proofs.</li>
       <li><strong>Privacy-enhancing technologies</strong>: anonymous credentials, private set intersection, and privacy-preserving data sharing and computation.</li>
       <li><strong>Blockchain and digital finance</strong>: payment channels, confidential transactions, and security for digital assets.</li>
     </ul>
@@ -39,7 +39,7 @@ Before joining Monash, Dr Yuen was an Assistant Professor in the [Department of 
     <h2 id="featured-publications">Featured publications</h2>
     <div class="home-featured-publications">
       {% for publication in featured_publications %}
-        {% if publication.permalink == "/publication/2023-05-sp" or publication.permalink == "/publication/2024-08-usenix" or publication.permalink == "/publication/2025-12-asiacrypt" %}
+        {% if publication.permalink == "/publication/2023-05-sp" or publication.permalink == "/publication/2024-08-usenix" or publication.permalink == "/publication/2026-11-icdm" or publication.permalink == "/publication/2027-01-usenix-ring-signature" %}
           <article class="home-featured-publication">
             <h3><a href="{{ publication.url | relative_url }}">{{ publication.title }}</a></h3>
             {% if publication.venue %}<p class="home-featured-publication__venue">{{ publication.venue }}</p>{% endif %}
@@ -60,9 +60,12 @@ Before joining Monash, Dr Yuen was an Assistant Professor in the [Department of 
   <section class="home-section home-section--news" aria-labelledby="news">
     <h2 id="news">News</h2>
     <ul class="home-news">
+      <li><time class="home-news__date" datetime="2026-12">Dec 2026:</time> <span><em>Fast Post-Quantum Ring Signature from Power Residue PRFs with QROM security</em> will appear at USENIX Security 2027.</span></li>
+      <li><time class="home-news__date" datetime="2026-12">Dec 2026:</time> <span><em>How Attackers Launder Funds through Mixers: Characterization and Detection on Ethereum</em> will appear at ACM SIGMETRICS 2027.</span></li>
+      <li><time class="home-news__date" datetime="2026-12">Dec 2026:</time> <span><em>Post-quantum Online/Offline Signatures based on Trapdoor Commitment</em> will appear at CT-RSAC 2027.</span></li>
+      <li><time class="home-news__date" datetime="2026-12">Dec 2026:</time> <span><em>The Tell in the Ring: Rethinking Monero’s Ring Privacy via Mining Rewards</em> will appear at FC 2027.</span></li>
       <li><time class="home-news__date" datetime="2026-09">Sep 2026:</time> <span>Two papers, <em>SuccinCT</em> and <em>HedgeSwap</em>, will appear at ESORICS 2026.</span></li>
       <li><time class="home-news__date" datetime="2026-08">Aug 2026:</time> <span><em>FlowShield</em> will appear at ICDM 2026.</span></li>
-      <li><time class="home-news__date" datetime="2026-07">Jul 2026:</time> <span><em>OblivSage</em> will appear at ACISP 2026.</span></li>
       <li><time class="home-news__date" datetime="2026-06">Jun 2026:</time> <span><em>GumSwap</em> will appear at ICDCS 2026.</span></li>
     </ul>
   </section>
