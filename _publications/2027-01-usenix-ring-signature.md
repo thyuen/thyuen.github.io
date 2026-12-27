@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2027-01-usenix-ring-signature
 excerpt: "A fast post-quantum ring signature using power residue PRFs with QROM security."
 date: 2027-08-11
-venue: '36th USENIX Security Symposium (USENIX Security 2027). August 11–13, 2027, Hyatt Regency Denver, Denver, Colorado, USA'
+venue: '36th USENIX Security Symposium (USENIX Security 2027). August 11–13, 2027, Denver, Colorado, USA'
 core_rank: 'A*'
 ccf_rank: 'A'
 preprinturl: 'https://eprint.iacr.org/2025/1841'

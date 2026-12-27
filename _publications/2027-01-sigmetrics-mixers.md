@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2027-01-sigmetrics-mixers
 excerpt: "A characterisation and detection study of how attackers launder funds through Ethereum mixers."
 date: 2027-06-07
-venue: 'ACM SIGMETRICS 2027. June 7–11, 2027, Atlanta, Georgia, USA'
+venue: 'ACM SIGMETRICS 2027. June 7–10, 2027, Atlanta, Georgia, USA'
 core_rank: 'A*'
 ccf_rank: 'B'
 preprinturl: 'https://arxiv.org/abs/2609.27807'

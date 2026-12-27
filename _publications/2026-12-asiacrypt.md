@@ -9,5 +9,6 @@ core_rank: 'A'
 ccf_rank: 'B'
 paperurl: ''
 preprinturl: 'https://eprint.iacr.org/2026/1949'
-citation: 'Xinyu Zhang, Weiping Ji, Tsz Hon Yuen, Ron Steinfeld, Joseph K. Liu and Shujie Cui. Verifiable Weighted Secret Sharing based on Chinese Remainder Theorem. To appear in Asiacrypt 2026.'
+doi: '10.1007/978-3-032-45186-6_19'
+citation: 'Xinyu Zhang, Weiping Ji, Tsz Hon Yuen, Ron Steinfeld, Joseph K. Liu, and Shujie Cui. “Verifiable Weighted Secret Sharing Based on Chinese Remainder Theorem.” In <i>Advances in Cryptology – ASIACRYPT 2026</i>, Part IX, Lecture Notes in Computer Science, vol. 17330, pp. 548–577, 2027.'
 ---

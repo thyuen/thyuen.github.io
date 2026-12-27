@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2027-01-fc-monero
 excerpt: "A study of Monero’s ring privacy in relation to mining rewards."
 date: 2027-02-08
-venue: 'Financial Cryptography and Data Security (FC 2027). February 8–12, 2027, Accra Beach Hotel & Spa, Barbados'
+venue: 'Financial Cryptography and Data Security (FC 2027). February 8–12, 2027, Rockley, Christ Church, Barbados'
 core_rank: 'A'
 ccf_rank: 'C'
 preprinturl: 'https://arxiv.org/abs/2612.38402'
