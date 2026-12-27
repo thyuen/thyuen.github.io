@@ -5,11 +5,45 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+selected_publications:
+  - path: _publications/2027-01-usenix-ring-signature.md
+    label: "USENIX Security 2027"
+  - path: _publications/2027-01-sigmetrics-mixers.md
+    label: "ACM SIGMETRICS 2027"
+  - path: _publications/2026-11-icdm.md
+    label: "IEEE ICDM 2026"
+  - path: _publications/2025-10-ccs.md
+    label: "ACM CCS 2025"
+  - path: _publications/2024-08-usenix.md
+    label: "USENIX Security 2024"
+  - path: _publications/2023-11-ccs.md
+    label: "ACM CCS 2023"
+  - path: _publications/2023-08-usenix.md
+    label: "USENIX Security 2023"
+  - path: _publications/2023-05-sp.md
+    label: "IEEE Symposium on Security and Privacy 2023"
+  - path: _publications/2021-11-ccs.md
+    label: "ACM CCS 2021"
+  - path: _publications/2021-08-crypto.md
+    label: "CRYPTO 2021"
+  - path: _publications/2017-12-02-ABE.md
+    label: "Journal of Computer and System Sciences, 2017"
+  - path: _publications/2015-10-AC.md
+    label: "IEEE Transactions on Computers, 2015"
+  - path: _publications/2012-04-EC.md
+    label: "EUROCRYPT 2012"
+selected_talks:
+  - path: _talks/2024-acisp.md
+    label: "Invited talk, ACISP 2024, Sydney, Australia"
+  - path: _talks/2018-06-04-BCC.md
+    label: "Invited talk, ACM Workshop on Blockchains, Cryptocurrencies and Contracts, 2018"
+  - path: _talks/2017-12-13-talk-1.md
+    label: "Invited talk, ISPEC 2017, Melbourne, Australia"
 ---
 
 {% include base_path %}
 
-Last updated: September 2026
+Last updated: December 2026
 
 <div class="cv-nav" aria-label="CV sections">
   <a href="#education">Education</a>
@@ -58,13 +92,29 @@ Last updated: September 2026
 
 <section class="cv-page cv-list-section" aria-labelledby="selected-publications">
   <h2 id="selected-publications">Selected publications</h2>
-  <ul class="cv-list-cards cv-card-list cv-list-cards--linked"><li class="cv-compact-card"><a href="/publication/2026-11-icdm/">FlowShield: cryptocurrency anti-money laundering with transaction semantics parsing and fund flow tracking</a><span>IEEE ICDM 2026</span></li><li class="cv-compact-card"><a href="/publication/2025-10-ccs/">Posterior Security: Anonymity and Message Hiding of Standard Signatures</a><span>ACM CCS 2025</span></li><li class="cv-compact-card"><a href="/publication/2024-08-usenix/">O-Ring and K-Star: Efficient Multi-party Private Set Intersection</a><span>USENIX Security 2024</span></li><li class="cv-compact-card"><a href="/publication/2023-11-ccs/">Efficient Multiplicative-to-Additive Function from Joye-Libert Cryptosystem and Its Application to Threshold ECDSA</a><span>ACM CCS 2023</span></li><li class="cv-compact-card"><a href="/publication/2023-08-usenix/">Efficient Unbalanced Private Set Intersection Cardinality and User-friendly Privacy-preserving Contact Tracing</a><span>USENIX Security 2023</span></li><li class="cv-compact-card"><a href="/publication/2023-05-sp/">BlindHub: Bitcoin-Compatible Privacy-Preserving Payment Channel Hubs Supporting Variable Amounts</a><span>IEEE Symposium on Security and Privacy 2023</span></li><li class="cv-compact-card"><a href="/publication/2021-11-ccs/">Efficient Online-friendly Two-Party ECDSA Signature</a><span>ACM CCS 2021</span></li><li class="cv-compact-card"><a href="/publication/2021-08-crypto/">DualRing: Generic Construction of Ring Signatures with Efficient Instantiations</a><span>CRYPTO 2021</span></li><li class="cv-compact-card"><a href="/publication/2017-12-02-ABE/">A General Framework for Secure Sharing of Personal Health Records in Cloud System</a><span>Journal of Computer and System Sciences, 2017</span></li><li class="cv-compact-card"><a href="/publication/2015-10-AC/">k-Times Attribute-Based Anonymous Access Control for Cloud Computing</a><span>IEEE Transactions on Computers, 2015</span></li><li class="cv-compact-card"><a href="/publication/2012-04-EC/">Identity-Based Encryption Resilient to Continual Auxiliary Leakage</a><span>EUROCRYPT 2012</span></li></ul>
+  <ul class="cv-list-cards cv-card-list cv-list-cards--linked">
+    {% for selection in page.selected_publications %}
+      {% assign item = site.publications | where: "path", selection.path | first %}
+      <li class="cv-compact-card">
+        <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+        <span>{{ selection.label | escape }}</span>
+      </li>
+    {% endfor %}
+  </ul>
   <p>For the complete publication list, please see the <a href="/publications/">Publications</a> page.</p>
 </section>
 
 <section class="cv-page cv-list-section" aria-labelledby="selected-talks">
   <h2 id="selected-talks">Selected talks</h2>
-  <ul class="cv-list-cards cv-card-list cv-list-cards--linked"><li class="cv-compact-card"><a href="/talks/2024-07-16-zkmatrix/">zkMatrix: Batched Short Proof for Committed Matrix Multiplication</a><span>Invited talk, ACISP 2024, Sydney, Australia</span></li><li class="cv-compact-card"><a href="/talks/2018-06-04-privacy-enhancing-consortium-blockchain/">Privacy-Enhancing Consortium Blockchain</a><span>Invited talk, ACM Workshop on Blockchains, Cryptocurrencies and Contracts, 2018</span></li><li class="cv-compact-card"><a href="/talks/2017-12-13-blockchain-how-crypto-meets-the-industry/">Blockchain: How Crypto Meets the Industry?</a><span>Invited talk, ISPEC 2017, Melbourne, Australia</span></li></ul>
+  <ul class="cv-list-cards cv-card-list cv-list-cards--linked">
+    {% for selection in page.selected_talks %}
+      {% assign item = site.talks | where: "path", selection.path | first %}
+      <li class="cv-compact-card">
+        <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+        <span>{{ selection.label | escape }}</span>
+      </li>
+    {% endfor %}
+  </ul>
   <p>For further presentations, please see the <a href="/talks/">Talks</a> page.</p>
 </section>
 
