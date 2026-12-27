@@ -123,6 +123,7 @@ include:
   - _pages
   - files
 exclude:
+  - cv.md # The CV is published from _pages/cv.md.
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
