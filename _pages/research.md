@@ -32,6 +32,11 @@ My research develops practical cryptographic and privacy-enhancing technologies 
       </a> — ASIACRYPT 2025
     </li>
     <li>
+      <a href="/publication/2025-10-ccs/">
+        Posterior Security: Anonymity and Message Hiding of Standard Signatures
+      </a> — ACM CCS 2025
+    </li>
+    <li>
       <a href="/publication/2021-11-ccs/">
         Efficient Online-friendly Two-Party ECDSA Signature
       </a> — ACM CCS 2021
@@ -107,7 +112,7 @@ My research develops practical cryptographic and privacy-enhancing technologies 
   <ul>
     <li>
       <a href="/publication/2026-11-icdm/">
-        FlowShield: cryptocurrency anti-money laundering with transaction semantics parsing and fund flow tracking
+        FlowShield: Cryptocurrency Anti-Money Laundering with Transaction Semantics Parsing and Fund Flow Tracking
       </a> — IEEE ICDM 2026
     </li>
     <li>
